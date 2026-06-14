@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', Helvetica, Arial, sans-serif">
+  <rect width="960" height="600" fill="#fafaf6"/>
+
+  <!-- 标题 -->
+  <text x="480" y="46" text-anchor="middle" font-size="26" font-weight="700" fill="#1a1a1a">三种狗绳手柄,你的手在受什么罪?</text>
+  <text x="480" y="74" text-anchor="middle" font-size="13" fill="#666">同样一只暴冲的狗,三种手柄给手的反馈完全不同</text>
+
+  <!-- ============ 面板 A:P 绳 ============ -->
+  <g transform="translate(40, 110)">
+    <rect x="0" y="0" width="280" height="380" rx="10" fill="#fff" stroke="#e0dccc" stroke-width="1.5"/>
+
+    <text x="140" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="#c44">P 绳 / Slip Lead</text>
+    <text x="140" y="52" text-anchor="middle" font-size="11" fill="#666">滑动活套,无限收紧</text>
+
+    <!-- 手(被勒) -->
+    <g transform="translate(140, 180)">
+      <!-- 手掌椭圆 -->
+      <ellipse cx="0" cy="0" rx="55" ry="38" fill="#f5d6b3" stroke="#c89968" stroke-width="1.5"/>
+      <!-- 紧紧勒住的细绳(收紧很紧) -->
+      <ellipse cx="0" cy="0" rx="60" ry="22" fill="none" stroke="#6a7a3e" stroke-width="5"/>
+      <!-- 压痕 -->
+      <line x1="-58" y1="-20" x2="-50" y2="-15" stroke="#a44" stroke-width="2"/>
+      <line x1="58" y1="-20" x2="50" y2="-15" stroke="#a44" stroke-width="2"/>
+      <line x1="-58" y1="20" x2="-50" y2="15" stroke="#a44" stroke-width="2"/>
+      <line x1="58" y1="20" x2="50" y2="15" stroke="#a44" stroke-width="2"/>
+      <!-- 痛苦标记 -->
+      <text x="0" y="-50" text-anchor="middle" font-size="20" fill="#c44">!</text>
+    </g>
+
+    <!-- 问题描述 -->
+    <text x="140" y="265" text-anchor="middle" font-size="12" font-weight="600" fill="#c44">问题</text>
+    <text x="140" y="285" text-anchor="middle" font-size="11" fill="#444">单层接触,压强集中</text>
+    <text x="140" y="302" text-anchor="middle" font-size="11" fill="#444">狗一暴冲就一直收紧</text>
+    <text x="140" y="319" text-anchor="middle" font-size="11" fill="#444">手没有"停下"的位置</text>
+
+    <!-- 评价 -->
+    <g transform="translate(40, 342)">
+      <text x="0" y="0" font-size="10" fill="#888">受力面积</text>
+      <text x="65" y="0" font-size="14" fill="#c44" font-weight="700">小</text>
+      <text x="100" y="0" font-size="10" fill="#888">自适应</text>
+      <text x="155" y="0" font-size="14" fill="#3a7a3a" font-weight="700">✓</text>
+      <text x="180" y="0" font-size="10" fill="#888">防过紧</text>
+      <text x="225" y="0" font-size="14" fill="#c44" font-weight="700">✗</text>
+    </g>
+  </g>
+
+  <!-- ============ 面板 B:固定软圈 ============ -->
+  <g transform="translate(340, 110)">
+    <rect x="0" y="0" width="280" height="380" rx="10" fill="#fff" stroke="#e0dccc" stroke-width="1.5"/>
+
+    <text x="140" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="#a87a2a">固定软圈手柄</text>
+    <text x="140" y="52" text-anchor="middle" font-size="11" fill="#666">出厂尺寸,不可调</text>
+
+    <!-- 手(松松垮垮在大圈里) -->
+    <g transform="translate(140, 180)">
+      <!-- 大圈 -->
+      <ellipse cx="0" cy="0" rx="80" ry="55" fill="none" stroke="#6a7a3e" stroke-width="8"/>
+      <!-- 手掌(小,在圈里晃) -->
+      <ellipse cx="0" cy="0" rx="45" ry="32" fill="#f5d6b3" stroke="#c89968" stroke-width="1.5"/>
+      <!-- 间隙标记 -->
+      <line x1="-78" y1="0" x2="-46" y2="0" stroke="#aaa" stroke-width="0.8" stroke-dasharray="2 2"/>
+      <line x1="46" y1="0" x2="78" y2="0" stroke="#aaa" stroke-width="0.8" stroke-dasharray="2 2"/>
+      <!-- 不安符号 -->
+      <text x="0" y="-65" text-anchor="middle" font-size="14" fill="#a87a2a">?</text>
+    </g>
+
+    <text x="140" y="265" text-anchor="middle" font-size="12" font-weight="600" fill="#a87a2a">问题</text>
+    <text x="140" y="285" text-anchor="middle" font-size="11" fill="#444">尺寸固定,手大握不进</text>
+    <text x="140" y="302" text-anchor="middle" font-size="11" fill="#444">手小则在圈里晃</text>
+    <text x="140" y="319" text-anchor="middle" font-size="11" fill="#444">受力时仍是单层接触</text>
+
+    <g transform="translate(40, 342)">
+      <text x="0" y="0" font-size="10" fill="#888">受力面积</text>
+      <text x="65" y="0" font-size="14" fill="#a87a2a" font-weight="700">中</text>
+      <text x="100" y="0" font-size="10" fill="#888">自适应</text>
+      <text x="155" y="0" font-size="14" fill="#c44" font-weight="700">✗</text>
+      <text x="180" y="0" font-size="10" fill="#888">防过紧</text>
+      <text x="225" y="0" font-size="14" fill="#3a7a3a" font-weight="700">✓</text>
+    </g>
+  </g>
+
+  <!-- ============ 面板 C:WOOF ============ -->
+  <g transform="translate(640, 110)">
+    <rect x="0" y="0" width="280" height="380" rx="10" fill="#f3f7e8" stroke="#7a9a3e" stroke-width="2"/>
+
+    <text x="140" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="#3a7a3a">WOOF 双层摩擦自锁</text>
+    <text x="140" y="52" text-anchor="middle" font-size="11" fill="#666">绕两圈,贴合后自动停住</text>
+
+    <!-- 手 + 双层绳 -->
+    <g transform="translate(140, 180)">
+      <!-- 手掌 -->
+      <ellipse cx="0" cy="0" rx="55" ry="38" fill="#f5d6b3" stroke="#c89968" stroke-width="1.5"/>
+      <!-- 第一层绳(贴手) -->
+      <ellipse cx="0" cy="0" rx="60" ry="44" fill="none" stroke="#6a7a3e" stroke-width="6"/>
+      <!-- 第二层绳(略偏移) -->
+      <ellipse cx="0" cy="4" rx="62" ry="46" fill="none" stroke="#5a6a30" stroke-width="6" opacity="0.85"/>
+      <!-- 两层贴合标记 -->
+      <circle cx="-58" cy="22" r="6" fill="none" stroke="#3a7a3a" stroke-width="1.5"/>
+      <circle cx="58" cy="22" r="6" fill="none" stroke="#3a7a3a" stroke-width="1.5"/>
+      <text x="0" y="-55" text-anchor="middle" font-size="14" fill="#3a7a3a" font-weight="700">✓</text>
+    </g>
+
+    <text x="140" y="265" text-anchor="middle" font-size="12" font-weight="600" fill="#3a7a3a">机制</text>
+    <text x="140" y="285" text-anchor="middle" font-size="11" fill="#444">双层绳,接触面积翻倍</text>
+    <text x="140" y="302" text-anchor="middle" font-size="11" fill="#444">活套自动收紧贴合手型</text>
+    <text x="140" y="319" text-anchor="middle" font-size="11" fill="#444">两层互相压住,自锁停下</text>
+
+    <g transform="translate(40, 342)">
+      <text x="0" y="0" font-size="10" fill="#888">受力面积</text>
+      <text x="65" y="0" font-size="14" fill="#3a7a3a" font-weight="700">大</text>
+      <text x="100" y="0" font-size="10" fill="#888">自适应</text>
+      <text x="155" y="0" font-size="14" fill="#3a7a3a" font-weight="700">✓</text>
+      <text x="180" y="0" font-size="10" fill="#888">防过紧</text>
+      <text x="225" y="0" font-size="14" fill="#3a7a3a" font-weight="700">✓</text>
+    </g>
+  </g>
+
+  <!-- ============ 底部:原理一句话 ============ -->
+  <g transform="translate(60, 520)">
+    <rect x="0" y="0" width="840" height="60" rx="8" fill="#fff3d6" stroke="#e0c878" stroke-width="1"/>
+    <text x="420" y="26" text-anchor="middle" font-size="13" font-weight="700" fill="#6a5018">
+      为什么 WOOF 能"贴合但不过紧"?
+    </text>
+    <text x="420" y="48" text-anchor="middle" font-size="12" fill="#5a4818">
+      绳-绳摩擦系数 &gt;&gt; 绳-金属摩擦系数 —— 两层绳子互相接触的瞬间,活套就被"卡死"在贴合位置,无法继续收紧。
+    </text>
+  </g>
+</svg>

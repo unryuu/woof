@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', Helvetica, Arial, sans-serif">
+  <!-- 暖白底 -->
+  <rect width="1080" height="1080" fill="#f5f1e6"/>
+
+  <!-- 角落装饰 · 简约几何 -->
+  <circle cx="80" cy="80" r="22" fill="#6a7a3e" opacity="0.18"/>
+  <circle cx="1000" cy="1000" r="32" fill="#6a7a3e" opacity="0.18"/>
+
+  <!-- 顶部小标签 -->
+  <g transform="translate(540, 130)">
+    <rect x="-90" y="-22" width="180" height="36" rx="18" fill="#6a7a3e"/>
+    <text x="0" y="3" text-anchor="middle" font-size="14" fill="#fff" font-weight="600" letter-spacing="2">OPEN SOURCE · CC0</text>
+  </g>
+
+  <!-- 大标题 WOOF -->
+  <text x="540" y="320" text-anchor="middle" font-size="200" font-weight="900" fill="#1a1a1a" letter-spacing="6">WOOF</text>
+
+  <!-- 缩写展开 -->
+  <text x="540" y="370" text-anchor="middle" font-size="22" fill="#6a7a3e" font-weight="600" letter-spacing="3">
+    Wrap-Once Open-source Friction-handle
+  </text>
+
+  <!-- 主标语 -->
+  <text x="540" y="448" text-anchor="middle" font-size="36" font-weight="700" fill="#1a1a1a">
+    自适应狗绳手柄
+  </text>
+  <text x="540" y="494" text-anchor="middle" font-size="22" fill="#666" font-weight="400">
+    遛狗一小时,手不再痛一整天
+  </text>
+
+  <!-- ====== 中段插画:手 + 双层绳 + 五金件 ====== -->
+  <g transform="translate(540, 680)">
+    <!-- 手 -->
+    <ellipse cx="0" cy="0" rx="120" ry="80" fill="#f0d2a6" stroke="#b88a55" stroke-width="2.5"/>
+    <!-- 第一层绳 -->
+    <ellipse cx="0" cy="-2" rx="130" ry="92" fill="none" stroke="#6a7a3e" stroke-width="14"/>
+    <!-- 第二层绳(贴在第一层旁边) -->
+    <ellipse cx="0" cy="8" rx="134" ry="96" fill="none" stroke="#5a6a30" stroke-width="14" opacity="0.9"/>
+
+    <!-- 五金件(8 字形) · 在手下方 -->
+    <g transform="translate(0, 130)">
+      <circle cx="-32" cy="0" r="26" fill="#9a9a9a" stroke="#3a3a3a" stroke-width="2"/>
+      <circle cx="32" cy="0" r="26" fill="#9a9a9a" stroke="#3a3a3a" stroke-width="2"/>
+      <rect x="-32" y="-17" width="64" height="34" fill="#9a9a9a"/>
+      <line x1="-32" y1="-17" x2="32" y2="-17" stroke="#3a3a3a" stroke-width="2"/>
+      <line x1="-32" y1="17" x2="32" y2="17" stroke="#3a3a3a" stroke-width="2"/>
+      <circle cx="-32" cy="0" r="14" fill="#6a7a3e"/>
+      <circle cx="32" cy="0" r="14" fill="#6a7a3e"/>
+    </g>
+
+    <!-- 锁定提示 -->
+    <g transform="translate(180, 30)">
+      <line x1="-30" y1="0" x2="0" y2="0" stroke="#c44" stroke-width="2"/>
+      <text x="6" y="-2" font-size="18" fill="#c44" font-weight="700">绳-绳摩擦</text>
+      <text x="6" y="22" font-size="18" fill="#c44" font-weight="700">自动锁定</text>
+    </g>
+    <g transform="translate(-180, 30)">
+      <line x1="0" y1="0" x2="30" y2="0" stroke="#3a7a3a" stroke-width="2"/>
+      <text x="-6" y="-2" text-anchor="end" font-size="18" fill="#3a7a3a" font-weight="700">双层包裹</text>
+      <text x="-6" y="22" text-anchor="end" font-size="18" fill="#3a7a3a" font-weight="700">压强减半</text>
+    </g>
+  </g>
+
+  <!-- ====== 底部 ====== -->
+  <text x="540" y="940" text-anchor="middle" font-size="20" fill="#444" font-weight="500">
+    一根 10mm 绳 · 一件 3D 打印五金 · 谁都能复刻
+  </text>
+  <text x="540" y="985" text-anchor="middle" font-size="14" fill="#888">
+    CC0 公共领域 · 商用免署名 · 无需署名
+  </text>
+</svg>

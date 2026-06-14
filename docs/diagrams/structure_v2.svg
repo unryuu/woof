@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 660" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', Helvetica, Arial, sans-serif">
+  <rect width="1080" height="660" fill="#fafaf6"/>
+
+  <!-- 标题 -->
+  <text x="540" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="#1a1a1a">V2 · 三叶草 + 75° 楔形卡扣</text>
+  <text x="540" y="64" text-anchor="middle" font-size="12" fill="#666">瓣中心距缩到 15mm,三瓣更紧凑;孔径不变(11mm),孔比例更显眼</text>
+
+  <!-- ============================================================
+       几何 (mm × 6 缩放),对齐 handle_hardware_v2.py:
+       LOBE_DISTANCE  15   -> 90
+       LOBE_R         10   -> 60
+       BITE_R         5    -> 30
+       BITE_DIST      15
+       HOLE_R         5.5  -> 33
+       CENTRAL_BRIDGE 12   -> 72
+
+       六切点:
+         L0/B60   (10,  8.66)mm -> ( 60, -51.96)
+         L0/B300  (10, -8.66)mm -> ( 60,  51.96)
+         L120/B60 ( 2.5, 12.99)mm -> ( 15, -77.94)
+         L120/B180(-12.5, 4.33)mm -> (-75, -25.98)
+         L240/B180(-12.5,-4.33)mm -> (-75,  25.98)
+         L240/B300( 2.5,-12.99)mm -> ( 15,  77.94)
+
+       楔形 4 顶点(L0 周围, 半角 37.5°):
+         A 内上 (19.36,  3.35)mm -> (116.18, -20.09)
+         B 外上 (22.93,  6.09)mm -> (137.60, -36.53)
+         C 外下 (22.93, -6.09)mm -> (137.60,  36.53)
+         D 内下 (19.36, -3.35)mm -> (116.18,  20.09)
+       ============================================================ -->
+
+  <g transform="translate(540, 330)">
+    <!-- 三叶草轮廓:3 凸 + 3 凹,瓣紧凑,凹弧短 -->
+    <path d="
+      M 60 -51.96
+      A 60 60 0 1 1 60 51.96
+      A 30 30 0 0 0 15 77.94
+      A 60 60 0 1 1 -75 25.98
+      A 30 30 0 0 0 -75 -25.98
+      A 60 60 0 1 1 15 -77.94
+      A 30 30 0 0 0 60 -51.96
+      Z"
+      fill="#9a9a9a" stroke="#3a3a3a" stroke-width="2.5"/>
+
+    <!-- 孔 1(左上瓣) -->
+    <circle cx="-45" cy="-77.94" r="33" fill="#fafaf6" stroke="#3a3a3a" stroke-width="1.8"/>
+    <text x="-45" y="-71.94" text-anchor="middle" font-size="18" font-weight="700" fill="#3a3a3a">1</text>
+
+    <!-- 孔 2(左下瓣) -->
+    <circle cx="-45" cy="77.94" r="33" fill="#fafaf6" stroke="#3a3a3a" stroke-width="1.8"/>
+    <text x="-45" y="83.94" text-anchor="middle" font-size="18" font-weight="700" fill="#3a3a3a">2</text>
+
+    <!-- 孔 3 圆 -->
+    <circle cx="90" cy="0" r="33" fill="#fafaf6" stroke="#3a3a3a" stroke-width="1.8"/>
+
+    <!-- 75° 楔形切口 -->
+    <path d="
+      M 116.18 -20.09
+      L 137.60 -36.53
+      A 60 60 0 0 1 137.60 36.53
+      L 116.18 20.09
+      A 33 33 0 0 0 116.18 -20.09
+      Z"
+      fill="#fafaf6" stroke="#3a3a3a" stroke-width="1.8"/>
+
+    <text x="73" y="6" text-anchor="middle" font-size="18" font-weight="700" fill="#3a3a3a">3</text>
+  </g>
+
+  <!-- ============ 标签 ============ -->
+  <line x1="476" y1="232" x2="340" y2="170" stroke="#444" stroke-width="0.8"/>
+  <text x="332" y="166" text-anchor="end" font-size="13" font-weight="600" fill="#1a1a1a">孔 1</text>
+  <text x="332" y="182" text-anchor="end" font-size="10.5" fill="#666">主绳从这进</text>
+
+  <line x1="476" y1="428" x2="340" y2="490" stroke="#444" stroke-width="0.8"/>
+  <text x="332" y="486" text-anchor="end" font-size="13" font-weight="600" fill="#1a1a1a">孔 2</text>
+  <text x="332" y="502" text-anchor="end" font-size="10.5" fill="#666">中转,串起两圈手柄</text>
+
+  <line x1="690" y1="330" x2="820" y2="370" stroke="#444" stroke-width="0.8"/>
+  <text x="828" y="366" text-anchor="start" font-size="13" font-weight="600" fill="#1a1a1a">孔 3 · 75° 楔形卡扣</text>
+  <text x="828" y="382" text-anchor="start" font-size="10.5" fill="#666">绳子直接侧塞进孔</text>
+  <text x="828" y="396" text-anchor="start" font-size="10.5" fill="#666">4 个尖角 R=1mm 倒圆</text>
+
+  <!-- 走线提示 -->
+  <g transform="translate(60, 90)">
+    <rect x="0" y="0" width="240" height="100" rx="8" fill="#fff3d6" stroke="#e0c878" stroke-width="1"/>
+    <text x="14" y="22" font-size="12" font-weight="700" fill="#5a4818">绳子走线</text>
+    <g font-size="11" fill="#5a4818">
+      <text x="14" y="44">狗 → 孔 1 → 绕手一圈 →</text>
+      <text x="14" y="62">孔 2 → 再绕手一圈 →</text>
+      <text x="14" y="80">孔 3(止结从楔口侧塞)</text>
+    </g>
+  </g>
+
+  <!-- 关键参数 -->
+  <g transform="translate(780, 90)">
+    <rect x="0" y="0" width="240" height="116" rx="8" fill="#f0eee5" stroke="#d8d4c4" stroke-width="1"/>
+    <text x="14" y="22" font-size="12" font-weight="700" fill="#333">关键尺寸</text>
+    <g font-size="11" fill="#444">
+      <text x="14" y="44">三孔同径 11mm · 绳径 10mm</text>
+      <text x="14" y="62">瓣外圆 R 10mm · 中心距 15mm</text>
+      <text x="14" y="80">凹弧 R 5mm</text>
+      <text x="14" y="98">楔形 75° · 倒圆 R 1mm</text>
+    </g>
+  </g>
+
+  <text x="540" y="610" text-anchor="middle" font-size="11" fill="#888">
+    示意图:实际走线请参考 docs/photos 中的实物照片,或用真实质感渲染版替换本图
+  </text>
+</svg>

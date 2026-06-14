@@ -1,0 +1,38 @@
+# =========================
+#  WOOF .gitignore
+# =========================
+#
+# 不该被 git 追踪的东西。
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+
+# 编辑器/IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# CadQuery / 3D 构建中间产物(STL/STEP 我们会推到仓库,这些不要)
+*.brep
+*.iges
+
+# 真实世界里也不该 commit 的东西
+*.dog_hair
+*.tear_stains
+muddy_paw_prints/
+backyard_holes/
+chewed_*.lead
+spaghetti.gcode
+failed_prints/*.stl

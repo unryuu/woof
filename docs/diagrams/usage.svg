@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 560" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', Helvetica, Arial, sans-serif">
+  <rect width="1080" height="560" fill="#fafaf6"/>
+
+  <!-- 标题 -->
+  <text x="540" y="46" text-anchor="middle" font-size="24" font-weight="700" fill="#1a1a1a">怎么用 — 三步上手</text>
+  <text x="540" y="72" text-anchor="middle" font-size="13" fill="#666">手心两次经过绳子,压强减半,这是舒适的关键</text>
+
+  <!-- ============ Panel 1:手伸进活套 ============ -->
+  <g transform="translate(40, 110)">
+    <rect x="0" y="0" width="320" height="380" rx="10" fill="#fff" stroke="#e0dccc" stroke-width="1.5"/>
+    <text x="160" y="32" text-anchor="middle" font-size="14" font-weight="700" fill="#3a7a3a">第 1 步</text>
+    <text x="160" y="52" text-anchor="middle" font-size="13" fill="#444">把手穿进活套</text>
+
+    <!-- 活套(松) -->
+    <ellipse cx="160" cy="200" rx="100" ry="110" fill="none" stroke="#6a7a3e" stroke-width="10" stroke-linecap="round"/>
+
+    <!-- 手(从下方插入,3/4 视角) -->
+    <g transform="translate(160, 220)">
+      <!-- 手腕 -->
+      <rect x="-22" y="60" width="44" height="50" rx="8" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5"/>
+      <!-- 手掌 -->
+      <ellipse cx="0" cy="20" rx="42" ry="52" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5"/>
+      <!-- 拇指 -->
+      <ellipse cx="-38" cy="0" rx="10" ry="18" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5" transform="rotate(-20 -38 0)"/>
+      <!-- 四指简笔 -->
+      <rect x="-20" y="-40" width="9" height="22" rx="4" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5"/>
+      <rect x="-7" y="-46" width="9" height="28" rx="4" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5"/>
+      <rect x="6" y="-44" width="9" height="26" rx="4" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5"/>
+      <rect x="19" y="-38" width="9" height="20" rx="4" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5"/>
+    </g>
+
+    <!-- 五金件挂在活套底端 -->
+    <g transform="translate(160, 310)">
+      <circle cx="-14" cy="0" r="11" fill="#9a9a9a" stroke="#3a3a3a" stroke-width="1.2"/>
+      <circle cx="14" cy="0" r="11" fill="#9a9a9a" stroke="#3a3a3a" stroke-width="1.2"/>
+      <rect x="-14" y="-7" width="28" height="14" fill="#9a9a9a"/>
+      <line x1="-14" y1="-7" x2="14" y2="-7" stroke="#3a3a3a" stroke-width="1.2"/>
+      <line x1="-14" y1="7" x2="14" y2="7" stroke="#3a3a3a" stroke-width="1.2"/>
+      <circle cx="-14" cy="0" r="6" fill="#6a7a3e"/>
+      <circle cx="14" cy="0" r="6" fill="#6a7a3e"/>
+    </g>
+
+    <text x="160" y="358" text-anchor="middle" font-size="11" fill="#888">绳在手背上 = 一层</text>
+  </g>
+
+  <!-- ============ Panel 2:绳尾绕一圈 ============ -->
+  <g transform="translate(380, 110)">
+    <rect x="0" y="0" width="320" height="380" rx="10" fill="#fff" stroke="#e0dccc" stroke-width="1.5"/>
+    <text x="160" y="32" text-anchor="middle" font-size="14" font-weight="700" fill="#3a7a3a">第 2 步</text>
+    <text x="160" y="52" text-anchor="middle" font-size="13" fill="#444">把绳尾再绕手一圈</text>
+
+    <!-- 两层活套(贴在一起) -->
+    <ellipse cx="160" cy="200" rx="100" ry="110" fill="none" stroke="#6a7a3e" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="160" cy="206" rx="105" ry="115" fill="none" stroke="#5a6a30" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+
+    <!-- 手 -->
+    <g transform="translate(160, 220)">
+      <rect x="-22" y="60" width="44" height="50" rx="8" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5"/>
+      <ellipse cx="0" cy="20" rx="42" ry="52" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5"/>
+      <ellipse cx="-38" cy="0" rx="10" ry="18" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5" transform="rotate(-20 -38 0)"/>
+      <rect x="-20" y="-40" width="9" height="22" rx="4" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5"/>
+      <rect x="-7" y="-46" width="9" height="28" rx="4" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5"/>
+      <rect x="6" y="-44" width="9" height="26" rx="4" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5"/>
+      <rect x="19" y="-38" width="9" height="20" rx="4" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5"/>
+    </g>
+
+    <!-- 绕圈动作箭头 -->
+    <g transform="translate(160, 220)">
+      <path d="M 70 -15 Q 100 0 80 25" stroke="#c44" stroke-width="2.5" fill="none" stroke-dasharray="4 3" marker-end="url(#arrR2)"/>
+      <text x="105" y="-20" font-size="11" fill="#c44" font-weight="600">再绕一圈</text>
+    </g>
+
+    <!-- 五金件 -->
+    <g transform="translate(160, 310)">
+      <circle cx="-14" cy="0" r="11" fill="#9a9a9a" stroke="#3a3a3a" stroke-width="1.2"/>
+      <circle cx="14" cy="0" r="11" fill="#9a9a9a" stroke="#3a3a3a" stroke-width="1.2"/>
+      <rect x="-14" y="-7" width="28" height="14" fill="#9a9a9a"/>
+      <line x1="-14" y1="-7" x2="14" y2="-7" stroke="#3a3a3a" stroke-width="1.2"/>
+      <line x1="-14" y1="7" x2="14" y2="7" stroke="#3a3a3a" stroke-width="1.2"/>
+      <circle cx="-14" cy="0" r="6" fill="#6a7a3e"/>
+      <circle cx="14" cy="0" r="6" fill="#6a7a3e"/>
+    </g>
+
+    <text x="160" y="358" text-anchor="middle" font-size="11" fill="#3a7a3a" font-weight="600">绳在手背上 = 两层(压强减半)</text>
+  </g>
+
+  <!-- ============ Panel 3:狗拽 → 锁定 ============ -->
+  <g transform="translate(720, 110)">
+    <rect x="0" y="0" width="320" height="380" rx="10" fill="#f3f7e8" stroke="#7a9a3e" stroke-width="2"/>
+    <text x="160" y="32" text-anchor="middle" font-size="14" font-weight="700" fill="#3a7a3a">第 3 步</text>
+    <text x="160" y="52" text-anchor="middle" font-size="13" fill="#444">狗一拽,两层互相压住 → 锁定</text>
+
+    <!-- 收紧后的两层活套(贴合手) -->
+    <ellipse cx="160" cy="200" rx="55" ry="65" fill="none" stroke="#6a7a3e" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="160" cy="204" rx="58" ry="68" fill="none" stroke="#5a6a30" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+
+    <!-- 手 -->
+    <g transform="translate(160, 220)">
+      <rect x="-22" y="60" width="44" height="50" rx="8" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5"/>
+      <ellipse cx="0" cy="20" rx="42" ry="52" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5"/>
+      <ellipse cx="-38" cy="0" rx="10" ry="18" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5" transform="rotate(-20 -38 0)"/>
+      <rect x="-20" y="-40" width="9" height="22" rx="4" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5"/>
+      <rect x="-7" y="-46" width="9" height="28" rx="4" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5"/>
+      <rect x="6" y="-44" width="9" height="26" rx="4" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5"/>
+      <rect x="19" y="-38" width="9" height="20" rx="4" fill="#f0d2a6" stroke="#b88a55" stroke-width="1.5"/>
+    </g>
+
+    <!-- 两层接触点高亮 -->
+    <circle cx="105" cy="200" r="9" fill="none" stroke="#c44" stroke-width="2"/>
+    <circle cx="215" cy="200" r="9" fill="none" stroke="#c44" stroke-width="2"/>
+    <text x="160" y="146" text-anchor="middle" font-size="11" fill="#c44" font-weight="600">两层绳在此互相挤压 → 自锁</text>
+
+    <!-- 狗拽方向 -->
+    <g transform="translate(160, 340)">
+      <line x1="-40" y1="0" x2="40" y2="0" stroke="#c44" stroke-width="2.5" marker-end="url(#arrR2)"/>
+      <text x="0" y="-7" text-anchor="middle" font-size="11" fill="#c44" font-weight="600">狗拽方向</text>
+    </g>
+  </g>
+
+  <!-- 箭头 -->
+  <defs>
+    <marker id="arrR2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#c44"/>
+    </marker>
+  </defs>
+
+  <!-- 底部提示 -->
+  <g transform="translate(60, 510)">
+    <rect x="0" y="0" width="960" height="36" rx="6" fill="#fff3d6" stroke="#e0c878" stroke-width="1"/>
+    <text x="480" y="22" text-anchor="middle" font-size="12" fill="#5a4818">
+      第 1+2 步合起来 = 你原型上一直在做的"绕两圈"动作,只是分解成两步看更清楚
+    </text>
+  </g>
+</svg>
