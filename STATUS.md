@@ -1,9 +1,9 @@
 ---
 project: WOOF
 status: 已完成
-updated: 2026-06-05
+updated: 2026-06-14
 push_ready: true
-pushed:
+pushed: 2026-06-14 https://github.com/mayunlong1994/woof
 account: 个人
 blocker:
 ---
@@ -25,10 +25,10 @@ blocker:
 
 ## 待办
 
-- [ ] `git init` + 首次 commit + 推送到 GitHub（交给专门上传 agent；当前盘上确认无 `.git`、无 remote）
-- [ ] 填 GitHub 用户名、建仓库
+- [x] `git init` + 首次 commit（91ba9f2）+ 推送到 https://github.com/mayunlong1994/woof（main 分支）
+- [x] 填 GitHub 用户名、建仓库（mayunlong1994/woof）
+- [x] `design/` 下 *.stl/*.step 构建产物已随仓库提交（免装 CadQuery 直接打印）
 - [ ] （可选，非阻塞）README 里把 V2 明确标为"推荐默认"（V2 实测更稳）
-- [ ] （可选，非阻塞）确认 `design/` 下 *.stl/*.step 构建产物是否随仓库提交（建议保留，方便他人免装 CadQuery 直接打印）
 
 ## 备注
 
