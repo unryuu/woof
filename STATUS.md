@@ -10,13 +10,13 @@ blocker:
 
 ## 目标
 
-开源一个"自适应狗绳手柄"参考设计（玩票性质，原版 CC0，后续新增原创内容 MITNC-1.0）。核心机制是双层绳的"绳—绳摩擦自锁"（原理同攀岩 prusik/klemheist 摩擦结）：散步时松弛，狗前冲时两层绳互相挤压被动锁定，同时双层包裹分担手心压强。起源是用户家狗"汉堡"咬断的一根 P 绳被反过来改造而成。
+开源一个"自适应狗绳手柄"参考设计（玩票性质，原版 CC0，后续新增原创内容 MITNC-1.1）。核心机制是双层绳的"绳—绳摩擦自锁"（原理同攀岩 prusik/klemheist 摩擦结）：散步时松弛，狗前冲时两层绳互相挤压被动锁定，同时双层包裹分担手心压强。起源是用户家狗"汉堡"咬断的一根 P 绳被反过来改造而成。
 
 ## 现状
 
 仓库内容完整，处于"可上传 GitHub"的待发布状态，全部产物已落盘核对：
 
-- 根目录：`README.md`（起源故事 + V0/V1/V2 复刻指南 + 3D打印参数）、`LICENSE`（新增内容 MITNC-1.0）、`LICENSE-CC0`（原版 CC0）、`CHANGELOG.md`（伪装成版本史的起源故事）、`prior-art.md`（现有技术调研）、`.gitignore`（含彩蛋）
+- 根目录：`README.md`（起源故事 + V0/V1/V2 复刻指南 + 3D打印参数）、`LICENSE`（新增内容 MITNC-1.1）、`LICENSE-CC0`（原版 CC0）、`CHANGELOG.md`（伪装成版本史的起源故事）、`prior-art.md`（现有技术调研）、`.gitignore`（含彩蛋）
 - `design/`：V1 八字哑铃形 + V2 三叶草形（推荐版），各含 `.py/.stl/.step/.svg` 四件套，CadQuery 已实际跑出 STL/STEP（V1 ~3.1MB、V2 ~2.2MB）
 - `docs/`：`principle.md`（Capstan 受力分析）、`diy_no_hardware.md`（零五金版）、`design_tokens.md`；`diagrams/`（cover/principle/structure/structure_v2/usage 共 5 张 SVG）；`photos/`（6 张实物原型照片，微信已清空 GPS/设备/时间元数据）
 - `tests/walk_test.feature`：Gherkin BDD 测试用例（程序员向梗）

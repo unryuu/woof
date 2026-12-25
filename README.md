@@ -125,7 +125,7 @@ V2 三叶草五金件实测打印参数,V1 同理。
 
 ## 许可
 
-截至 [这次提交](https://github.com/unryuu/woof/tree/30e7ff2fb6f28e5cee392f25918d62a0d3077821) 已按 [CC0 1.0](LICENSE-CC0) 发布的内容仍可自由使用。此后作者新增的受版权保护的原创部分采用 [MITNC-1.0](LICENSE)。
+截至 [这次提交](https://github.com/unryuu/woof/tree/30e7ff2fb6f28e5cee392f25918d62a0d3077821) 已按 [CC0 1.0](LICENSE-CC0) 发布的内容仍可自由使用。此后作者新增的受版权保护的原创部分采用 [MITNC-1.1](LICENSE)。
 
 ## 状态
 
